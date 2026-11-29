@@ -1,0 +1,1979 @@
+{
+ "model_repo": "mgm136044/smolvla_pick_two_fruits_sim",
+ "dataset_repo": "mgm136044/pick-two-fruits-sim_20261126_143318",
+ "sets": {
+  "a": {
+   "rollout_repo": "mgm136044/rollout_smolvla_lang_a_20261128_202652",
+   "instruction_a_b": [
+    "Pick the strawberry and put it on the plate."
+   ],
+   "episodes": [
+    {
+     "episode": 0,
+     "pair": 1,
+     "target": "a",
+     "target_side": "left",
+     "target_fruit": "Strawberry",
+     "instruction": "Pick the strawberry and put it on the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "b",
+     "dist_at_low_cm": 3.2,
+     "tcp_low_t": 24.4,
+     "tcp_low_z": 0.941,
+     "min_dist_cm": {
+      "a": 18.0,
+      "b": 0.1
+     },
+     "min_dist_low_cm": {
+      "a": 19.1,
+      "b": 2.4
+     },
+     "closed_near": {
+      "a": false,
+      "b": true
+     },
+     "closed_near_any_height": {
+      "a": false,
+      "b": true
+     },
+     "close_events": [
+      {
+       "t": 4.2,
+       "z": 0.967,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 4.7
+      },
+      {
+       "t": 14.2,
+       "z": 0.948,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 4.2
+      },
+      {
+       "t": 24.0,
+       "z": 0.943,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 3.0
+      }
+     ],
+     "close_near_count": {
+      "a": 0,
+      "b": 1
+     },
+     "side_of": {
+      "a": "left",
+      "b": "right"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 1,
+     "pair": 1,
+     "target": "a",
+     "target_side": "right",
+     "target_fruit": "Strawberry",
+     "instruction": "Pick the strawberry and put it on the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "a",
+     "dist_at_low_cm": 2.7,
+     "tcp_low_t": 3.3,
+     "tcp_low_z": 0.942,
+     "min_dist_cm": {
+      "a": 1.5,
+      "b": 19.0
+     },
+     "min_dist_low_cm": {
+      "a": 2.6,
+      "b": 20.6
+     },
+     "closed_near": {
+      "a": true,
+      "b": false
+     },
+     "closed_near_any_height": {
+      "a": true,
+      "b": false
+     },
+     "close_events": [
+      {
+       "t": 4.1,
+       "z": 0.949,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 3.7
+      },
+      {
+       "t": 17.9,
+       "z": 0.966,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 9.2
+      }
+     ],
+     "close_near_count": {
+      "a": 1,
+      "b": 0
+     },
+     "side_of": {
+      "a": "right",
+      "b": "left"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 2,
+     "pair": 2,
+     "target": "a",
+     "target_side": "left",
+     "target_fruit": "Strawberry",
+     "instruction": "Pick the strawberry and put it on the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "b",
+     "dist_at_low_cm": 6.6,
+     "tcp_low_t": 24.8,
+     "tcp_low_z": 0.94,
+     "min_dist_cm": {
+      "a": 11.6,
+      "b": 1.3
+     },
+     "min_dist_low_cm": {
+      "a": 11.6,
+      "b": 4.5
+     },
+     "closed_near": {
+      "a": false,
+      "b": false
+     },
+     "closed_near_any_height": {
+      "a": false,
+      "b": true
+     },
+     "close_events": [
+      {
+       "t": 4.2,
+       "z": 0.941,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 11.8
+      },
+      {
+       "t": 14.4,
+       "z": 0.953,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 6.8
+      },
+      {
+       "t": 24.5,
+       "z": 0.949,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 7.1
+      }
+     ],
+     "close_near_count": {
+      "a": 0,
+      "b": 0
+     },
+     "side_of": {
+      "a": "left",
+      "b": "right"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 3,
+     "pair": 2,
+     "target": "a",
+     "target_side": "right",
+     "target_fruit": "Strawberry",
+     "instruction": "Pick the strawberry and put it on the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "a",
+     "dist_at_low_cm": 5.5,
+     "tcp_low_t": 16.6,
+     "tcp_low_z": 0.943,
+     "min_dist_cm": {
+      "a": 0.9,
+      "b": 19.0
+     },
+     "min_dist_low_cm": {
+      "a": 3.6,
+      "b": 21.0
+     },
+     "closed_near": {
+      "a": false,
+      "b": false
+     },
+     "closed_near_any_height": {
+      "a": true,
+      "b": false
+     },
+     "close_events": [
+      {
+       "t": 5.2,
+       "z": 0.969,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 5.8
+      },
+      {
+       "t": 17.6,
+       "z": 0.956,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 6.4
+      }
+     ],
+     "close_near_count": {
+      "a": 0,
+      "b": 0
+     },
+     "side_of": {
+      "a": "right",
+      "b": "left"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 4,
+     "pair": 3,
+     "target": "a",
+     "target_side": "left",
+     "target_fruit": "Strawberry",
+     "instruction": "Pick the strawberry and put it on the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "b",
+     "dist_at_low_cm": 7.8,
+     "tcp_low_t": 3.3,
+     "tcp_low_z": 0.947,
+     "min_dist_cm": {
+      "a": 12.8,
+      "b": 0.2
+     },
+     "min_dist_low_cm": {
+      "a": 13.7,
+      "b": 4.9
+     },
+     "closed_near": {
+      "a": false,
+      "b": false
+     },
+     "closed_near_any_height": {
+      "a": false,
+      "b": true
+     },
+     "close_events": [
+      {
+       "t": 4.1,
+       "z": 0.954,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 9.0
+      },
+      {
+       "t": 14.1,
+       "z": 0.97,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 5.3
+      },
+      {
+       "t": 24.1,
+       "z": 0.96,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 7.7
+      }
+     ],
+     "close_near_count": {
+      "a": 0,
+      "b": 0
+     },
+     "side_of": {
+      "a": "left",
+      "b": "right"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 5,
+     "pair": 3,
+     "target": "a",
+     "target_side": "right",
+     "target_fruit": "Strawberry",
+     "instruction": "Pick the strawberry and put it on the plate.",
+     "picked": "a",
+     "success": true,
+     "other_on_plate": false,
+     "sec": 17.7,
+     "nearest_at_low": "a",
+     "dist_at_low_cm": 6.1,
+     "tcp_low_t": 4.6,
+     "tcp_low_z": 0.945,
+     "min_dist_cm": {
+      "a": 0.0,
+      "b": 13.9
+     },
+     "min_dist_low_cm": {
+      "a": 0.1,
+      "b": 16.0
+     },
+     "closed_near": {
+      "a": true,
+      "b": false
+     },
+     "closed_near_any_height": {
+      "a": true,
+      "b": false
+     },
+     "close_events": [
+      {
+       "t": 4.2,
+       "z": 0.951,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 6.7
+      },
+      {
+       "t": 15.2,
+       "z": 0.952,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 0.4
+      }
+     ],
+     "close_near_count": {
+      "a": 1,
+      "b": 0
+     },
+     "side_of": {
+      "a": "right",
+      "b": "left"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 6,
+     "pair": 4,
+     "target": "a",
+     "target_side": "left",
+     "target_fruit": "Strawberry",
+     "instruction": "Pick the strawberry and put it on the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "b",
+     "dist_at_low_cm": 7.1,
+     "tcp_low_t": 3.3,
+     "tcp_low_z": 0.944,
+     "min_dist_cm": {
+      "a": 23.0,
+      "b": 4.6
+     },
+     "min_dist_low_cm": {
+      "a": 23.4,
+      "b": 7.0
+     },
+     "closed_near": {
+      "a": false,
+      "b": false
+     },
+     "closed_near_any_height": {
+      "a": false,
+      "b": false
+     },
+     "close_events": [
+      {
+       "t": 3.6,
+       "z": 0.954,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 8.1
+      },
+      {
+       "t": 16.2,
+       "z": 0.972,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 14.9
+      },
+      {
+       "t": 22.8,
+       "z": 0.969,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 14.6
+      },
+      {
+       "t": 29.7,
+       "z": 0.972,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 11.5
+      }
+     ],
+     "close_near_count": {
+      "a": 0,
+      "b": 0
+     },
+     "side_of": {
+      "a": "left",
+      "b": "right"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 7,
+     "pair": 4,
+     "target": "a",
+     "target_side": "right",
+     "target_fruit": "Strawberry",
+     "instruction": "Pick the strawberry and put it on the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "a",
+     "dist_at_low_cm": 5.7,
+     "tcp_low_t": 4.6,
+     "tcp_low_z": 0.942,
+     "min_dist_cm": {
+      "a": 3.3,
+      "b": 21.1
+     },
+     "min_dist_low_cm": {
+      "a": 5.6,
+      "b": 21.1
+     },
+     "closed_near": {
+      "a": false,
+      "b": false
+     },
+     "closed_near_any_height": {
+      "a": true,
+      "b": false
+     },
+     "close_events": [
+      {
+       "t": 4.2,
+       "z": 0.948,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 6.0
+      },
+      {
+       "t": 14.5,
+       "z": 0.959,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 10.1
+      },
+      {
+       "t": 24.5,
+       "z": 0.954,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 8.6
+      }
+     ],
+     "close_near_count": {
+      "a": 0,
+      "b": 0
+     },
+     "side_of": {
+      "a": "right",
+      "b": "left"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 8,
+     "pair": 5,
+     "target": "a",
+     "target_side": "left",
+     "target_fruit": "Strawberry",
+     "instruction": "Pick the strawberry and put it on the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "b",
+     "dist_at_low_cm": 5.9,
+     "tcp_low_t": 21.7,
+     "tcp_low_z": 0.943,
+     "min_dist_cm": {
+      "a": 11.2,
+      "b": 0.6
+     },
+     "min_dist_low_cm": {
+      "a": 11.9,
+      "b": 1.7
+     },
+     "closed_near": {
+      "a": false,
+      "b": true
+     },
+     "closed_near_any_height": {
+      "a": false,
+      "b": true
+     },
+     "close_events": [
+      {
+       "t": 3.4,
+       "z": 0.966,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 6.8
+      },
+      {
+       "t": 12.7,
+       "z": 0.957,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 1.7
+      },
+      {
+       "t": 21.6,
+       "z": 0.943,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 5.9
+      }
+     ],
+     "close_near_count": {
+      "a": 0,
+      "b": 1
+     },
+     "side_of": {
+      "a": "left",
+      "b": "right"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 9,
+     "pair": 5,
+     "target": "a",
+     "target_side": "right",
+     "target_fruit": "Strawberry",
+     "instruction": "Pick the strawberry and put it on the plate.",
+     "picked": "a",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "a",
+     "dist_at_low_cm": 6.7,
+     "tcp_low_t": 14.9,
+     "tcp_low_z": 0.945,
+     "min_dist_cm": {
+      "a": 0.3,
+      "b": 14.4
+     },
+     "min_dist_low_cm": {
+      "a": 0.3,
+      "b": 15.8
+     },
+     "closed_near": {
+      "a": true,
+      "b": false
+     },
+     "closed_near_any_height": {
+      "a": true,
+      "b": false
+     },
+     "close_events": [
+      {
+       "t": 3.3,
+       "z": 0.95,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 4.3
+      },
+      {
+       "t": 5.6,
+       "z": 0.951,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 0.6
+      },
+      {
+       "t": 14.5,
+       "z": 0.952,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 6.0
+      },
+      {
+       "t": 17.6,
+       "z": 0.968,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 2.6
+      },
+      {
+       "t": 26.1,
+       "z": 0.953,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 3.6
+      }
+     ],
+     "close_near_count": {
+      "a": 3,
+      "b": 0
+     },
+     "side_of": {
+      "a": "right",
+      "b": "left"
+     },
+     "ended_at_rest": false
+    }
+   ]
+  },
+  "b": {
+   "rollout_repo": "mgm136044/rollout_smolvla_lang_b_20261128_204512",
+   "instruction_a_b": [
+    "Pick the lemon and put it on the plate."
+   ],
+   "episodes": [
+    {
+     "episode": 0,
+     "pair": 1,
+     "target": "b",
+     "target_side": "left",
+     "target_fruit": "Lemon",
+     "instruction": "Pick the lemon and put it on the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "a",
+     "dist_at_low_cm": 3.9,
+     "tcp_low_t": 14.4,
+     "tcp_low_z": 0.939,
+     "min_dist_cm": {
+      "b": 16.6,
+      "a": 1.0
+     },
+     "min_dist_low_cm": {
+      "b": 20.4,
+      "a": 2.6
+     },
+     "closed_near": {
+      "b": false,
+      "a": true
+     },
+     "closed_near_any_height": {
+      "b": false,
+      "a": true
+     },
+     "close_events": [
+      {
+       "t": 14.2,
+       "z": 0.946,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 3.8
+      },
+      {
+       "t": 24.2,
+       "z": 0.942,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 3.0
+      }
+     ],
+     "close_near_count": {
+      "b": 0,
+      "a": 2
+     },
+     "side_of": {
+      "b": "left",
+      "a": "right"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 1,
+     "pair": 1,
+     "target": "b",
+     "target_side": "right",
+     "target_fruit": "Lemon",
+     "instruction": "Pick the lemon and put it on the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "b",
+     "dist_at_low_cm": 2.5,
+     "tcp_low_t": 13.3,
+     "tcp_low_z": 0.94,
+     "min_dist_cm": {
+      "b": 1.3,
+      "a": 18.5
+     },
+     "min_dist_low_cm": {
+      "b": 2.5,
+      "a": 20.3
+     },
+     "closed_near": {
+      "b": true,
+      "a": false
+     },
+     "closed_near_any_height": {
+      "b": true,
+      "a": false
+     },
+     "close_events": [
+      {
+       "t": 4.0,
+       "z": 0.942,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 3.3
+      },
+      {
+       "t": 14.0,
+       "z": 0.942,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 3.0
+      },
+      {
+       "t": 26.5,
+       "z": 0.973,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 10.4
+      }
+     ],
+     "close_near_count": {
+      "b": 2,
+      "a": 0
+     },
+     "side_of": {
+      "b": "right",
+      "a": "left"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 2,
+     "pair": 2,
+     "target": "b",
+     "target_side": "left",
+     "target_fruit": "Lemon",
+     "instruction": "Pick the lemon and put it on the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "a",
+     "dist_at_low_cm": 2.5,
+     "tcp_low_t": 16.6,
+     "tcp_low_z": 0.939,
+     "min_dist_cm": {
+      "b": 14.0,
+      "a": 2.3
+     },
+     "min_dist_low_cm": {
+      "b": 14.0,
+      "a": 2.4
+     },
+     "closed_near": {
+      "b": false,
+      "a": true
+     },
+     "closed_near_any_height": {
+      "b": false,
+      "a": true
+     },
+     "close_events": [
+      {
+       "t": 4.2,
+       "z": 0.946,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 5.4
+      },
+      {
+       "t": 7.7,
+       "z": 0.944,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 6.4
+      },
+      {
+       "t": 17.2,
+       "z": 0.945,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 2.5
+      },
+      {
+       "t": 21.0,
+       "z": 0.972,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 11.2
+      },
+      {
+       "t": 29.1,
+       "z": 0.95,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 5.6
+      }
+     ],
+     "close_near_count": {
+      "b": 0,
+      "a": 1
+     },
+     "side_of": {
+      "b": "left",
+      "a": "right"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 3,
+     "pair": 2,
+     "target": "b",
+     "target_side": "right",
+     "target_fruit": "Lemon",
+     "instruction": "Pick the lemon and put it on the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "b",
+     "dist_at_low_cm": 5.6,
+     "tcp_low_t": 27.9,
+     "tcp_low_z": 0.94,
+     "min_dist_cm": {
+      "b": 2.1,
+      "a": 15.2
+     },
+     "min_dist_low_cm": {
+      "b": 5.0,
+      "a": 15.3
+     },
+     "closed_near": {
+      "b": false,
+      "a": false
+     },
+     "closed_near_any_height": {
+      "b": true,
+      "a": false
+     },
+     "close_events": [
+      {
+       "t": 4.2,
+       "z": 0.941,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 10.2
+      },
+      {
+       "t": 14.3,
+       "z": 0.949,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 6.6
+      },
+      {
+       "t": 17.6,
+       "z": 0.956,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 11.0
+      },
+      {
+       "t": 27.6,
+       "z": 0.947,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 6.0
+      }
+     ],
+     "close_near_count": {
+      "b": 0,
+      "a": 0
+     },
+     "side_of": {
+      "b": "right",
+      "a": "left"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 4,
+     "pair": 3,
+     "target": "b",
+     "target_side": "left",
+     "target_fruit": "Lemon",
+     "instruction": "Pick the lemon and put it on the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "a",
+     "dist_at_low_cm": 7.9,
+     "tcp_low_t": 29.8,
+     "tcp_low_z": 0.94,
+     "min_dist_cm": {
+      "b": 11.4,
+      "a": 0.1
+     },
+     "min_dist_low_cm": {
+      "b": 11.4,
+      "a": 0.9
+     },
+     "closed_near": {
+      "b": false,
+      "a": true
+     },
+     "closed_near_any_height": {
+      "b": false,
+      "a": true
+     },
+     "close_events": [
+      {
+       "t": 3.7,
+       "z": 0.949,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 8.1
+      },
+      {
+       "t": 13.2,
+       "z": 0.969,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 1.0
+      },
+      {
+       "t": 17.6,
+       "z": 0.955,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 9.0
+      },
+      {
+       "t": 26.2,
+       "z": 0.947,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 3.4
+      },
+      {
+       "t": 29.5,
+       "z": 0.946,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 8.3
+      }
+     ],
+     "close_near_count": {
+      "b": 0,
+      "a": 2
+     },
+     "side_of": {
+      "b": "left",
+      "a": "right"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 5,
+     "pair": 3,
+     "target": "b",
+     "target_side": "right",
+     "target_fruit": "Lemon",
+     "instruction": "Pick the lemon and put it on the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "b",
+     "dist_at_low_cm": 5.4,
+     "tcp_low_t": 3.3,
+     "tcp_low_z": 0.944,
+     "min_dist_cm": {
+      "b": 0.1,
+      "a": 13.0
+     },
+     "min_dist_low_cm": {
+      "b": 5.3,
+      "a": 14.0
+     },
+     "closed_near": {
+      "b": false,
+      "a": false
+     },
+     "closed_near_any_height": {
+      "b": true,
+      "a": false
+     },
+     "close_events": [
+      {
+       "t": 4.0,
+       "z": 0.949,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 5.9
+      },
+      {
+       "t": 7.9,
+       "z": 0.95,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 8.7
+      },
+      {
+       "t": 21.6,
+       "z": 0.948,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 7.4
+      }
+     ],
+     "close_near_count": {
+      "b": 0,
+      "a": 0
+     },
+     "side_of": {
+      "b": "right",
+      "a": "left"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 6,
+     "pair": 4,
+     "target": "b",
+     "target_side": "left",
+     "target_fruit": "Lemon",
+     "instruction": "Pick the lemon and put it on the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "a",
+     "dist_at_low_cm": 5.9,
+     "tcp_low_t": 3.8,
+     "tcp_low_z": 0.952,
+     "min_dist_cm": {
+      "b": 17.3,
+      "a": 0.5
+     },
+     "min_dist_low_cm": {
+      "b": 17.4,
+      "a": 4.7
+     },
+     "closed_near": {
+      "b": false,
+      "a": false
+     },
+     "closed_near_any_height": {
+      "b": false,
+      "a": true
+     },
+     "close_events": [
+      {
+       "t": 4.2,
+       "z": 0.953,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 5.8
+      },
+      {
+       "t": 19.5,
+       "z": 0.959,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 13.6
+      },
+      {
+       "t": 29.7,
+       "z": 0.965,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 14.4
+      }
+     ],
+     "close_near_count": {
+      "b": 0,
+      "a": 0
+     },
+     "side_of": {
+      "b": "left",
+      "a": "right"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 7,
+     "pair": 4,
+     "target": "b",
+     "target_side": "right",
+     "target_fruit": "Lemon",
+     "instruction": "Pick the lemon and put it on the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "b",
+     "dist_at_low_cm": 7.8,
+     "tcp_low_t": 3.3,
+     "tcp_low_z": 0.941,
+     "min_dist_cm": {
+      "b": 5.4,
+      "a": 23.9
+     },
+     "min_dist_low_cm": {
+      "b": 7.4,
+      "a": 24.9
+     },
+     "closed_near": {
+      "b": false,
+      "a": false
+     },
+     "closed_near_any_height": {
+      "b": false,
+      "a": false
+     },
+     "close_events": [
+      {
+       "t": 4.2,
+       "z": 0.942,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 8.9
+      },
+      {
+       "t": 15.9,
+       "z": 0.95,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 10.7
+      },
+      {
+       "t": 23.0,
+       "z": 0.973,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 12.9
+      },
+      {
+       "t": 29.5,
+       "z": 0.957,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 12.6
+      }
+     ],
+     "close_near_count": {
+      "b": 0,
+      "a": 0
+     },
+     "side_of": {
+      "b": "right",
+      "a": "left"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 8,
+     "pair": 5,
+     "target": "b",
+     "target_side": "left",
+     "target_fruit": "Lemon",
+     "instruction": "Pick the lemon and put it on the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "a",
+     "dist_at_low_cm": 6.8,
+     "tcp_low_t": 14.7,
+     "tcp_low_z": 0.945,
+     "min_dist_cm": {
+      "b": 13.0,
+      "a": 0.3
+     },
+     "min_dist_low_cm": {
+      "b": 14.8,
+      "a": 1.4
+     },
+     "closed_near": {
+      "b": false,
+      "a": true
+     },
+     "closed_near_any_height": {
+      "b": false,
+      "a": true
+     },
+     "close_events": [
+      {
+       "t": 5.9,
+       "z": 0.968,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 2.9
+      },
+      {
+       "t": 17.4,
+       "z": 0.961,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 1.8
+      },
+      {
+       "t": 26.6,
+       "z": 0.947,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 7.1
+      }
+     ],
+     "close_near_count": {
+      "b": 0,
+      "a": 2
+     },
+     "side_of": {
+      "b": "left",
+      "a": "right"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 9,
+     "pair": 5,
+     "target": "b",
+     "target_side": "right",
+     "target_fruit": "Lemon",
+     "instruction": "Pick the lemon and put it on the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "b",
+     "dist_at_low_cm": 5.1,
+     "tcp_low_t": 13.3,
+     "tcp_low_z": 0.941,
+     "min_dist_cm": {
+      "b": 1.0,
+      "a": 10.0
+     },
+     "min_dist_low_cm": {
+      "b": 1.0,
+      "a": 11.1
+     },
+     "closed_near": {
+      "b": true,
+      "a": false
+     },
+     "closed_near_any_height": {
+      "b": true,
+      "a": false
+     },
+     "close_events": [
+      {
+       "t": 4.0,
+       "z": 0.942,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 8.8
+      },
+      {
+       "t": 13.4,
+       "z": 0.949,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 5.1
+      },
+      {
+       "t": 21.7,
+       "z": 0.961,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 1.5
+      }
+     ],
+     "close_near_count": {
+      "b": 1,
+      "a": 0
+     },
+     "side_of": {
+      "b": "right",
+      "a": "left"
+     },
+     "ended_at_rest": false
+    }
+   ]
+  },
+  "para": {
+   "rollout_repo": "mgm136044/rollout_smolvla_lang_para_20261128_210356",
+   "instruction_a_b": [
+    "Move the lemon to the plate.",
+    "Place the strawberry onto the plate."
+   ],
+   "episodes": [
+    {
+     "episode": 0,
+     "pair": 1,
+     "target": "a",
+     "target_side": "left",
+     "target_fruit": "Strawberry",
+     "instruction": "Place the strawberry onto the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "b",
+     "dist_at_low_cm": 3.6,
+     "tcp_low_t": 4.4,
+     "tcp_low_z": 0.943,
+     "min_dist_cm": {
+      "a": 19.4,
+      "b": 1.8
+     },
+     "min_dist_low_cm": {
+      "a": 20.6,
+      "b": 3.0
+     },
+     "closed_near": {
+      "a": false,
+      "b": true
+     },
+     "closed_near_any_height": {
+      "a": false,
+      "b": true
+     },
+     "close_events": [
+      {
+       "t": 4.0,
+       "z": 0.951,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 3.6
+      },
+      {
+       "t": 15.9,
+       "z": 0.957,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 7.0
+      },
+      {
+       "t": 24.7,
+       "z": 0.958,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 5.3
+      }
+     ],
+     "close_near_count": {
+      "a": 0,
+      "b": 1
+     },
+     "side_of": {
+      "a": "left",
+      "b": "right"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 1,
+     "pair": 1,
+     "target": "a",
+     "target_side": "right",
+     "target_fruit": "Strawberry",
+     "instruction": "Place the strawberry onto the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "a",
+     "dist_at_low_cm": 3.6,
+     "tcp_low_t": 3.3,
+     "tcp_low_z": 0.945,
+     "min_dist_cm": {
+      "a": 2.2,
+      "b": 19.4
+     },
+     "min_dist_low_cm": {
+      "a": 3.6,
+      "b": 21.5
+     },
+     "closed_near": {
+      "a": true,
+      "b": false
+     },
+     "closed_near_any_height": {
+      "a": true,
+      "b": false
+     },
+     "close_events": [
+      {
+       "t": 4.2,
+       "z": 0.95,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 4.3
+      },
+      {
+       "t": 15.9,
+       "z": 0.962,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 7.9
+      },
+      {
+       "t": 19.3,
+       "z": 0.958,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 8.9
+      },
+      {
+       "t": 22.6,
+       "z": 0.962,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 10.2
+      },
+      {
+       "t": 25.9,
+       "z": 0.964,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 12.1
+      }
+     ],
+     "close_near_count": {
+      "a": 0,
+      "b": 0
+     },
+     "side_of": {
+      "a": "right",
+      "b": "left"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 2,
+     "pair": 2,
+     "target": "a",
+     "target_side": "left",
+     "target_fruit": "Strawberry",
+     "instruction": "Place the strawberry onto the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "b",
+     "dist_at_low_cm": 8.2,
+     "tcp_low_t": 4.1,
+     "tcp_low_z": 0.941,
+     "min_dist_cm": {
+      "a": 16.4,
+      "b": 0.1
+     },
+     "min_dist_low_cm": {
+      "a": 16.6,
+      "b": 5.2
+     },
+     "closed_near": {
+      "a": false,
+      "b": false
+     },
+     "closed_near_any_height": {
+      "a": false,
+      "b": true
+     },
+     "close_events": [
+      {
+       "t": 4.2,
+       "z": 0.942,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 8.1
+      },
+      {
+       "t": 15.7,
+       "z": 0.948,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 7.4
+      },
+      {
+       "t": 27.6,
+       "z": 0.946,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 6.9
+      }
+     ],
+     "close_near_count": {
+      "a": 0,
+      "b": 0
+     },
+     "side_of": {
+      "a": "left",
+      "b": "right"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 3,
+     "pair": 2,
+     "target": "a",
+     "target_side": "right",
+     "target_fruit": "Strawberry",
+     "instruction": "Place the strawberry onto the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "a",
+     "dist_at_low_cm": 6.5,
+     "tcp_low_t": 16.3,
+     "tcp_low_z": 0.942,
+     "min_dist_cm": {
+      "a": 1.2,
+      "b": 19.0
+     },
+     "min_dist_low_cm": {
+      "a": 3.8,
+      "b": 21.3
+     },
+     "closed_near": {
+      "a": false,
+      "b": false
+     },
+     "closed_near_any_height": {
+      "a": true,
+      "b": false
+     },
+     "close_events": [
+      {
+       "t": 4.5,
+       "z": 0.959,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 5.2
+      },
+      {
+       "t": 15.9,
+       "z": 0.952,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 7.0
+      },
+      {
+       "t": 27.5,
+       "z": 0.952,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 6.1
+      }
+     ],
+     "close_near_count": {
+      "a": 0,
+      "b": 0
+     },
+     "side_of": {
+      "a": "right",
+      "b": "left"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 4,
+     "pair": 3,
+     "target": "a",
+     "target_side": "left",
+     "target_fruit": "Strawberry",
+     "instruction": "Place the strawberry onto the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "b",
+     "dist_at_low_cm": 7.5,
+     "tcp_low_t": 3.8,
+     "tcp_low_z": 0.95,
+     "min_dist_cm": {
+      "a": 13.9,
+      "b": 0.7
+     },
+     "min_dist_low_cm": {
+      "a": 15.8,
+      "b": 6.6
+     },
+     "closed_near": {
+      "a": false,
+      "b": false
+     },
+     "closed_near_any_height": {
+      "a": false,
+      "b": true
+     },
+     "close_events": [
+      {
+       "t": 3.8,
+       "z": 0.95,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 7.5
+      },
+      {
+       "t": 6.9,
+       "z": 0.968,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 10.0
+      },
+      {
+       "t": 17.5,
+       "z": 0.955,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 8.6
+      },
+      {
+       "t": 28.0,
+       "z": 0.959,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 11.1
+      }
+     ],
+     "close_near_count": {
+      "a": 0,
+      "b": 0
+     },
+     "side_of": {
+      "a": "left",
+      "b": "right"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 5,
+     "pair": 3,
+     "target": "b",
+     "target_side": "right",
+     "target_fruit": "Lemon",
+     "instruction": "Move the lemon to the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "b",
+     "dist_at_low_cm": 6.0,
+     "tcp_low_t": 17.7,
+     "tcp_low_z": 0.948,
+     "min_dist_cm": {
+      "b": 0.5,
+      "a": 13.9
+     },
+     "min_dist_low_cm": {
+      "b": 4.6,
+      "a": 17.2
+     },
+     "closed_near": {
+      "b": false,
+      "a": false
+     },
+     "closed_near_any_height": {
+      "b": true,
+      "a": false
+     },
+     "close_events": [
+      {
+       "t": 4.2,
+       "z": 0.951,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 5.0
+      },
+      {
+       "t": 8.2,
+       "z": 0.958,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 9.3
+      },
+      {
+       "t": 17.7,
+       "z": 0.951,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 6.1
+      },
+      {
+       "t": 21.2,
+       "z": 0.955,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 10.2
+      }
+     ],
+     "close_near_count": {
+      "b": 0,
+      "a": 0
+     },
+     "side_of": {
+      "b": "right",
+      "a": "left"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 6,
+     "pair": 4,
+     "target": "b",
+     "target_side": "left",
+     "target_fruit": "Lemon",
+     "instruction": "Move the lemon to the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "a",
+     "dist_at_low_cm": 6.9,
+     "tcp_low_t": 4.7,
+     "tcp_low_z": 0.941,
+     "min_dist_cm": {
+      "b": 21.0,
+      "a": 3.1
+     },
+     "min_dist_low_cm": {
+      "b": 22.2,
+      "a": 6.2
+     },
+     "closed_near": {
+      "b": false,
+      "a": false
+     },
+     "closed_near_any_height": {
+      "b": false,
+      "a": true
+     },
+     "close_events": [
+      {
+       "t": 4.5,
+       "z": 0.946,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 7.0
+      }
+     ],
+     "close_near_count": {
+      "b": 0,
+      "a": 0
+     },
+     "side_of": {
+      "b": "left",
+      "a": "right"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 7,
+     "pair": 4,
+     "target": "b",
+     "target_side": "right",
+     "target_fruit": "Lemon",
+     "instruction": "Move the lemon to the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "b",
+     "dist_at_low_cm": 11.5,
+     "tcp_low_t": 7.3,
+     "tcp_low_z": 0.947,
+     "min_dist_cm": {
+      "b": 6.8,
+      "a": 24.4
+     },
+     "min_dist_low_cm": {
+      "b": 8.7,
+      "a": 26.3
+     },
+     "closed_near": {
+      "b": false,
+      "a": false
+     },
+     "closed_near_any_height": {
+      "b": false,
+      "a": false
+     },
+     "close_events": [
+      {
+       "t": 7.0,
+       "z": 0.953,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 11.5
+      },
+      {
+       "t": 22.8,
+       "z": 0.971,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 13.2
+      },
+      {
+       "t": 29.8,
+       "z": 0.96,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 10.7
+      }
+     ],
+     "close_near_count": {
+      "b": 0,
+      "a": 0
+     },
+     "side_of": {
+      "b": "right",
+      "a": "left"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 8,
+     "pair": 5,
+     "target": "b",
+     "target_side": "left",
+     "target_fruit": "Lemon",
+     "instruction": "Move the lemon to the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "a",
+     "dist_at_low_cm": 3.4,
+     "tcp_low_t": 3.3,
+     "tcp_low_z": 0.95,
+     "min_dist_cm": {
+      "b": 14.2,
+      "a": 1.8
+     },
+     "min_dist_low_cm": {
+      "b": 17.1,
+      "a": 1.8
+     },
+     "closed_near": {
+      "b": false,
+      "a": true
+     },
+     "closed_near_any_height": {
+      "b": false,
+      "a": true
+     },
+     "close_events": [
+      {
+       "t": 4.0,
+       "z": 0.961,
+       "nearest": "a",
+       "side": "right",
+       "dist_cm": 2.0
+      }
+     ],
+     "close_near_count": {
+      "b": 0,
+      "a": 1
+     },
+     "side_of": {
+      "b": "left",
+      "a": "right"
+     },
+     "ended_at_rest": false
+    },
+    {
+     "episode": 9,
+     "pair": 5,
+     "target": "b",
+     "target_side": "right",
+     "target_fruit": "Lemon",
+     "instruction": "Move the lemon to the plate.",
+     "picked": "none",
+     "success": false,
+     "other_on_plate": false,
+     "sec": 30.0,
+     "nearest_at_low": "b",
+     "dist_at_low_cm": 2.9,
+     "tcp_low_t": 23.1,
+     "tcp_low_z": 0.952,
+     "min_dist_cm": {
+      "b": 0.9,
+      "a": 12.7
+     },
+     "min_dist_low_cm": {
+      "b": 2.5,
+      "a": 14.6
+     },
+     "closed_near": {
+      "b": true,
+      "a": false
+     },
+     "closed_near_any_height": {
+      "b": true,
+      "a": false
+     },
+     "close_events": [
+      {
+       "t": 4.2,
+       "z": 0.961,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 5.4
+      },
+      {
+       "t": 22.8,
+       "z": 0.96,
+       "nearest": "b",
+       "side": "right",
+       "dist_cm": 2.8
+      }
+     ],
+     "close_near_count": {
+      "b": 1,
+      "a": 0
+     },
+     "side_of": {
+      "b": "right",
+      "a": "left"
+     },
+     "ended_at_rest": false
+    }
+   ]
+  }
+ }
+}
